@@ -1,0 +1,17 @@
+{
+  "name": "zenpyro",
+  "version": "1.0.0",
+  "description": "Installs the Zenpyro website redesign skill for Claude Code, Codex, Antigravity and Hermes, and connects it to your CRM.",
+  "type": "module",
+  "bin": { "zenpyro": "bin/zenpyro.js" },
+  "files": ["bin", "src", "README.md"],
+  "engines": { "node": ">=22" },
+  "homepage": "https://zenpyro.com",
+  "repository": "github:zenpyrodigital/zenpyro",
+  "private": true,
+  "author": "Zenpyro Technologies Inc.",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@clack/prompts": "1.9.0"
+  }
+}
